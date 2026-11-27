@@ -2,6 +2,68 @@
 
 Um RPG de terminal feito em **Java puro**, construído em **50 exercícios progressivos** de Programação Orientada a Objetos e Quality Assurance.
 
+## Código Java
+
+Clique no nome de um arquivo para abrir o código no GitHub.
+
+[Abrir o código principal do jogo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java) · [Ver os 50 exercícios](#-os-50-exercícios)
+
+### Classes do jogo
+
+| Arquivo | Classe |
+| --- | --- |
+| [Arma.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Arma.java) | Arma |
+| [Batalha.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Batalha.java) | esta versão devolve a vitória ao Jogo, que conclui a fase |
+| [CadastroHeroi.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/CadastroHeroi.java) | preenche o objeto recebido, sem criar outro herói |
+| [CadastroMonstro.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/CadastroMonstro.java) | Cadastro Monstro |
+| [Fase.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Fase.java) | Fase |
+| [Heroi.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) | vida igual ou menor que zero significa derrota |
+| [ImpressoraRPG.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/ImpressoraRPG.java) | a mesma impressora pode receber diferentes objetos |
+| [Inventario.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Inventario.java) | Inventario |
+| [Jogo.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) | as poções compartilham a quantidade do inventário, conforme o modelo pedido |
+| [Loja.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Loja.java) | o ouro é inteiro; não arredondamos preços fracionados de armas |
+| [Monstro.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Monstro.java) | a alteração acontece neste próprio objeto |
+| [Pocao.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Pocao.java) | Pocao |
+
+### Programas e testes
+
+| Arquivo | Classe |
+| --- | --- |
+| [ArmaTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ArmaTest01.java) | Arma Test01 |
+| [BatalhaTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest01.java) | Batalha Test01 |
+| [BatalhaTest02.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest02.java) | Batalha Test02 |
+| [BatalhaTest03.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest03.java) | Batalha Test03 |
+| [CadastroHeroiTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/CadastroHeroiTest01.java) | Cadastro Heroi Test01 |
+| [CadastroMonstroTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/CadastroMonstroTest01.java) | Cadastro Monstro Test01 |
+| [CenariosQA.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/CenariosQA.java) | Cenarios QA |
+| [FaseTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/FaseTest01.java) | uma fase referencia seu inimigo |
+| [HeroiTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest01.java) | dois objetos com todos os atributos preenchidos e exibidos |
+| [HeroiTest02.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest02.java) | executar com -ea para habilitar as verificações |
+| [HeroiTest03.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest03.java) | Heroi Test03 |
+| [HeroiTest04.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest04.java) | Heroi Test04 |
+| [HeroiTest05.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest05.java) | Heroi Test05 |
+| [HeroiTest06.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest06.java) | Heroi Test06 |
+| [HeroiTest07.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest07.java) | Heroi Test07 |
+| [ImpressoraRPGTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ImpressoraRPGTest01.java) | Impressora RPG Test01 |
+| [InventarioTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/InventarioTest01.java) | referências entre herói, inventário e arma |
+| [JogoCompletoTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoCompletoTest01.java) | Jogo Completo Test01 |
+| [JogoTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java) | Jogo Test01 |
+| [LimitesCombateTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LimitesCombateTest01.java) | Limites Combate Test01 |
+| [LojaTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LojaTest01.java) | Loja Test01 |
+| [LojaTest02.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LojaTest02.java) | Loja Test02 |
+| [MonstroTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest01.java) | monstros e suas recompensas |
+| [MonstroTest02.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest02.java) | Monstro Test02 |
+| [MonstroTest03.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest03.java) | Monstro Test03 |
+| [MonstroTest04.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest04.java) | ataques até a vida chegar a zero |
+| [MonstroTest05.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest05.java) | Monstro Test05 |
+| [NivelTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/NivelTest01.java) | Nivel Test01 |
+| [PocaoTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest01.java) | neste ponto apenas criamos e exibimos as poções |
+| [PocaoTest02.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest02.java) | Pocao Test02 |
+| [PocaoTest03.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest03.java) | Pocao Test03 |
+| [RecompensaTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/RecompensaTest01.java) | Recompensa Test01 |
+| [ReferenciaTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ReferenciaTest01.java) | Referencia Test01 |
+| [ValidacaoHeroiTest01.java](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ValidacaoHeroiTest01.java) | nenhuma entrada inválida pode modificar o objeto |
+
 O Reino de Eldoria foi invadido. Crie seu herói, enfrente o Goblin, explore a Caverna dos Ossos e derrote o Guardião Sombrio no castelo.
 
 **Um projeto que cresce a cada exercício:** classes e objetos primeiro, depois comportamentos, combate, menus e testes.
@@ -25,7 +87,7 @@ git clone https://github.com/Milesdev275/JOGO-RPG.git
 cd JOGO-RPG
 ```
 
-**No IntelliJ IDEA:** abra a pasta, selecione o JDK e execute o `main` de [JogoTest01](src/rpg/test/JogoTest01.java).
+**No IntelliJ IDEA:** abra a pasta, selecione o JDK e execute o `main` de [JogoTest01](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java).
 
 **No PowerShell:**
 
@@ -64,14 +126,14 @@ A Poção Grande, com cura 50, também existe como objeto e nos exemplos didáti
 
 | Regra | Como funciona | Código |
 | --- | --- | --- |
-| Dano | Maior valor entre 1 e ataque total menos defesa | [Heroi](src/rpg/dominio/Heroi.java), [Monstro](src/rpg/dominio/Monstro.java) |
-| Vida | Nunca fica abaixo de zero | [Heroi](src/rpg/dominio/Heroi.java) |
-| Cura | Precisa ser positiva e respeita a vida máxima | [Heroi](src/rpg/dominio/Heroi.java) |
-| Arma | O ataque básico soma o bônus da arma equipada | [Inventario](src/rpg/dominio/Inventario.java) |
-| Turno | O inimigo reage depois de uma ação válida, se continuar vivo | [Batalha](src/rpg/dominio/Batalha.java) |
-| Fuga | Encerra o combate sem recompensa | [Batalha](src/rpg/dominio/Batalha.java) |
-| Evolução | Consome `nivel * 100` XP, acrescenta 3 de ataque e 10 de vida máxima | [Heroi](src/rpg/dominio/Heroi.java) |
-| Recompensa | Monstro e fase impedem entregas repetidas | [Jogo](src/rpg/dominio/Jogo.java) |
+| Dano | Maior valor entre 1 e ataque total menos defesa | [Heroi](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java), [Monstro](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Monstro.java) |
+| Vida | Nunca fica abaixo de zero | [Heroi](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) |
+| Cura | Precisa ser positiva e respeita a vida máxima | [Heroi](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) |
+| Arma | O ataque básico soma o bônus da arma equipada | [Inventario](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Inventario.java) |
+| Turno | O inimigo reage depois de uma ação válida, se continuar vivo | [Batalha](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Batalha.java) |
+| Fuga | Encerra o combate sem recompensa | [Batalha](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Batalha.java) |
+| Evolução | Consome `nivel * 100` XP, acrescenta 3 de ataque e 10 de vida máxima | [Heroi](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) |
+| Recompensa | Monstro e fase impedem entregas repetidas | [Jogo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
 
 Arma.preco permanece `double`, como no projeto inicial. Como o ouro é inteiro, a loja aceita preços inteiros positivos e recusa preços fracionados, negativos ou não finitos.
 
@@ -103,76 +165,76 @@ Clique no nome para abrir o código correspondente. Eles evoluem o mesmo projeto
 
 | # | Exercício |
 | --- | --- |
-| 01 | [Criando o projeto](src/rpg/test/JogoTest01.java) |
-| 02 | [Classe Heroi](src/rpg/dominio/Heroi.java) |
-| 03 | [Dois heróis](src/rpg/test/HeroiTest01.java) |
-| 04 | [Classe Monstro](src/rpg/dominio/Monstro.java) |
-| 05 | [Primeiros inimigos](src/rpg/test/MonstroTest01.java) |
-| 06 | [Armas](src/rpg/test/ArmaTest01.java) |
-| 07 | [Poções](src/rpg/test/PocaoTest01.java) |
-| 08 | [Inventário](src/rpg/dominio/Inventario.java) |
-| 09 | [Fases](src/rpg/test/FaseTest01.java) |
-| 10 | [Classe Jogo](src/rpg/dominio/Jogo.java) |
+| 01 | [Criando o projeto](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java) |
+| 02 | [Classe Heroi](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) |
+| 03 | [Dois heróis](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest01.java) |
+| 04 | [Classe Monstro](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Monstro.java) |
+| 05 | [Primeiros inimigos](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest01.java) |
+| 06 | [Armas](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ArmaTest01.java) |
+| 07 | [Poções](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest01.java) |
+| 08 | [Inventário](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Inventario.java) |
+| 09 | [Fases](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/FaseTest01.java) |
+| 10 | [Classe Jogo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
 
 ### 💚 Fase 2 — Comportamentos dos personagens
 
 | # | Exercício |
 | --- | --- |
-| 11 | [Herói vivo](src/rpg/test/HeroiTest02.java) |
-| 12 | [Monstro vivo](src/rpg/test/MonstroTest02.java) |
-| 13 | [Ataque total](src/rpg/test/HeroiTest03.java) |
-| 14 | [Dano do herói](src/rpg/test/HeroiTest04.java) |
-| 15 | [Dano do monstro](src/rpg/test/MonstroTest03.java) |
-| 16 | [Herói recebe dano](src/rpg/test/HeroiTest05.java) |
-| 17 | [Monstro recebe dano](src/rpg/test/MonstroTest04.java) |
-| 18 | [Cura do herói](src/rpg/test/HeroiTest06.java) |
-| 19 | [Resumo do herói](src/rpg/test/HeroiTest07.java) |
-| 20 | [Resumo do monstro](src/rpg/test/MonstroTest05.java) |
+| 11 | [Herói vivo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest02.java) |
+| 12 | [Monstro vivo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest02.java) |
+| 13 | [Ataque total](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest03.java) |
+| 14 | [Dano do herói](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest04.java) |
+| 15 | [Dano do monstro](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest03.java) |
+| 16 | [Herói recebe dano](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest05.java) |
+| 17 | [Monstro recebe dano](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest04.java) |
+| 18 | [Cura do herói](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest06.java) |
+| 19 | [Resumo do herói](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/HeroiTest07.java) |
+| 20 | [Resumo do monstro](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/MonstroTest05.java) |
 
 ### ⚔️ Fase 3 — Classes trabalhando juntas
 
 | # | Exercício |
 | --- | --- |
-| 21 | [Impressora do RPG](src/rpg/dominio/ImpressoraRPG.java) |
-| 22 | [Cadastro de heróis](src/rpg/dominio/CadastroHeroi.java) |
-| 23 | [Cadastro de monstros](src/rpg/dominio/CadastroMonstro.java) |
-| 24 | [Ataque do herói](src/rpg/test/BatalhaTest01.java) |
-| 25 | [Contra-ataque](src/rpg/test/BatalhaTest02.java) |
-| 26 | [Turno de combate](src/rpg/test/BatalhaTest03.java) |
-| 27 | [Uso de poção](src/rpg/test/PocaoTest02.java) |
-| 28 | [Loja de poções](src/rpg/test/LojaTest01.java) |
-| 29 | [Compra de armas](src/rpg/test/LojaTest02.java) |
-| 30 | [Recompensas](src/rpg/test/RecompensaTest01.java) |
+| 21 | [Impressora do RPG](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/ImpressoraRPG.java) |
+| 22 | [Cadastro de heróis](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/CadastroHeroi.java) |
+| 23 | [Cadastro de monstros](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/CadastroMonstro.java) |
+| 24 | [Ataque do herói](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest01.java) |
+| 25 | [Contra-ataque](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest02.java) |
+| 26 | [Turno de combate](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest03.java) |
+| 27 | [Uso de poção](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest02.java) |
+| 28 | [Loja de poções](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LojaTest01.java) |
+| 29 | [Compra de armas](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LojaTest02.java) |
+| 30 | [Recompensas](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/RecompensaTest01.java) |
 
 ### 🧭 Fase 4 — O jogo interativo
 
 | # | Exercício |
 | --- | --- |
-| 31 | [Subida de nível](src/rpg/dominio/Heroi.java) |
-| 32 | [Três fases em array](src/rpg/test/JogoTest01.java) |
-| 33 | [Configuração do jogo](src/rpg/dominio/Jogo.java) |
-| 34 | [Boas-vindas](src/rpg/dominio/Jogo.java) |
-| 35 | [Menu principal](src/rpg/dominio/Jogo.java) |
-| 36 | [Leitura e execução de opções](src/rpg/dominio/Jogo.java) |
-| 37 | [Laço principal](src/rpg/dominio/Jogo.java) |
-| 38 | [Batalha interativa](src/rpg/dominio/Batalha.java) |
-| 39 | [Loja e inventário](src/rpg/dominio/Jogo.java) |
-| 40 | [Avanço de fase](src/rpg/dominio/Jogo.java) |
+| 31 | [Subida de nível](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Heroi.java) |
+| 32 | [Três fases em array](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java) |
+| 33 | [Configuração do jogo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 34 | [Boas-vindas](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 35 | [Menu principal](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 36 | [Leitura e execução de opções](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 37 | [Laço principal](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 38 | [Batalha interativa](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Batalha.java) |
+| 39 | [Loja e inventário](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 40 | [Avanço de fase](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
 
 ### 🧪 Fase 5 — QA e finalização
 
 | # | Exercício |
 | --- | --- |
-| 41 | [Impressão do inventário](src/rpg/dominio/ImpressoraRPG.java) |
-| 42 | [Entradas inválidas](src/rpg/dominio/Jogo.java) |
-| 43 | [Validação do cadastro](src/rpg/test/ValidacaoHeroiTest01.java) |
-| 44 | [Testes de poção](src/rpg/test/PocaoTest01.java) |
-| 45 | [Testes da loja](src/rpg/test/LojaTest01.java) |
-| 46 | [Referências de objetos](src/rpg/test/ReferenciaTest01.java) |
-| 47 | [Limites do combate](src/rpg/test/BatalhaTest01.java) |
-| 48 | [Testes de experiência](src/rpg/test/NivelTest01.java) |
-| 49 | [Relatório de QA](docs/RELATORIO_QA.md) |
-| 50 | [RPG completo](src/rpg/test/JogoTest01.java) |
+| 41 | [Impressão do inventário](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/ImpressoraRPG.java) |
+| 42 | [Entradas inválidas](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/dominio/Jogo.java) |
+| 43 | [Validação do cadastro](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ValidacaoHeroiTest01.java) |
+| 44 | [Testes de poção](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/PocaoTest01.java) |
+| 45 | [Testes da loja](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/LojaTest01.java) |
+| 46 | [Referências de objetos](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/ReferenciaTest01.java) |
+| 47 | [Limites do combate](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/BatalhaTest01.java) |
+| 48 | [Testes de experiência](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/NivelTest01.java) |
+| 49 | [Relatório de QA](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/docs/RELATORIO_QA.md) |
+| 50 | [RPG completo](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/src/rpg/test/JogoTest01.java) |
 
 ## 🧪 Como testar
 
@@ -182,9 +244,9 @@ Clique no nome para abrir o código correspondente. Eles evoluem o mesmo projeto
 
 Os testes usam `main`, verificações de estado e assertions habilitadas com `-ea`. O script pula apenas o ponto de entrada interativo `JogoTest01`.
 
-- [Relatório de QA](docs/RELATORIO_QA.md): 15 casos integrados, incluindo vitória, derrota, fuga, compras, XP, entrada inválida e chefe final.
-- [Resultado completo dos testes](docs/resultado-testes.txt): saída registrada das classes executadas.
-- [Partida completa](docs/partida-completa.txt): execução real de `JogoTest01` do nome do herói à vitória final.
+- [Relatório de QA](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/docs/RELATORIO_QA.md): 15 casos integrados, incluindo vitória, derrota, fuga, compras, XP, entrada inválida e chefe final.
+- [Resultado completo dos testes](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/docs/resultado-testes.txt): saída registrada das classes executadas.
+- [Partida completa](https://github.com/Elton-Silva607/JOGO-RPG/blob/main/docs/partida-completa.txt): execução real de `JogoTest01` do nome do herói à vitória final.
 
 Os casos aprovados documentam os caminhos executados. Outras combinações ainda podem revelar defeitos.
 
